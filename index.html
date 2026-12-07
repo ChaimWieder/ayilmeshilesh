@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0e13">
+<title>ayilmeshilesh</title>
+<meta name="description" content="ayilmeshilesh: programming, IT, tinkering, and automation.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/terminal.js" defer></script>
+</head>
+<body>
+<div class="window">
+  <header class="titlebar">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="title">ayilmeshilesh@localhost: ~</span>
+  </header>
+  <nav class="tabs" aria-label="Main">
+    <a href="index.html" aria-current="page">home</a>
+    <a href="about.html">about</a>
+    <a href="work.html">work</a>
+    <a href="forums.html">forums</a>
+  </nav>
+  <main class="screen" id="term">
+    <div class="boot" id="boot">
+      <p class="cmd reveal"><span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~</span><span class="s">$</span></span> <span class="c">whoami</span></p>
+      <h1 class="reveal">ayilmeshilesh</h1>
+      <p class="cmd reveal"><span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~</span><span class="s">$</span></span> <span class="c">cat motd.txt</span></p>
+      <p class="out reveal">I write code, fix IT problems, take things apart, and automate whatever I am tired of doing by hand.</p>
+      <p class="cmd reveal"><span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~</span><span class="s">$</span></span> <span class="c">ls</span></p>
+      <p class="out reveal"><a href="about.html">about/</a>  <a href="work.html">work/</a>  <a href="forums.html">forums/</a></p>
+      <p class="cmd reveal"><span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~</span><span class="s">$</span></span> <span class="c">cat links.list</span></p>
+      <dl class="ls reveal">
+        <div><dt>ivelt</dt><dd><a data-forum="ivelt" href="https://www.ivelt.com/forum/memberlist.php?mode=viewprofile&amp;u=24041" target="_blank" rel="noopener noreferrer">iVelt profile</a></dd></div>
+        <div><dt>jtech</dt><dd><a data-forum="jtech" href="https://jtechforums.org/u/ayilmeshilesh/summary" target="_blank" rel="noopener noreferrer">JTech Forums profile</a></dd></div>
+        <div><dt>yidtish</dt><dd><a data-forum="yidtish" href="https://forum.yidtish.com/memberlist.php?mode=viewprofile&amp;u=1665" target="_blank" rel="noopener noreferrer">YidTish profile</a></dd></div>
+        <div><dt>github</dt><dd><a data-forum="github" href="https://github.com/ChaimWieder" target="_blank" rel="noopener noreferrer">GitHub profile</a></dd></div>
+      </dl>
+    </div>
+    <div id="term-out" aria-live="polite"></div>
+    <div class="prompt-line" id="prompt" hidden>
+      <span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~</span><span class="s">$</span></span>
+      <input id="term-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="200" dir="auto" placeholder="type help" aria-label="Terminal prompt. Type help to list commands.">
+    </div>
+  </main>
+  <footer class="status">
+    <span>static html, no cookies, no trackers</span>
+    <span id="ver"></span>
+  </footer>
+</div>
+</body>
+</html>

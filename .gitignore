@@ -1,0 +1,14 @@
+# secrets
+.env
+*.key
+*.pem
+# logs, caches, OS cruft
+*.log
+.cache/
+.DS_Store
+Thumbs.db
+node_modules/
+# local-only working files
+CLAUDE.md
+.claude/
+tests/

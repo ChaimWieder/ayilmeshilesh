@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0e13">
+<title>work | ayilmeshilesh</title>
+<meta name="description" content="What ayilmeshilesh works on: programming, IT, tinkering, and automation.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<div class="window">
+  <header class="titlebar">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="title">ayilmeshilesh@localhost: ~/work</span>
+  </header>
+  <nav class="tabs" aria-label="Main">
+    <a href="index.html">home</a>
+    <a href="about.html">about</a>
+    <a href="work.html" aria-current="page">work</a>
+    <a href="forums.html">forums</a>
+  </nav>
+  <main class="screen" id="term">
+    <p class="cmd"><span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~/work</span><span class="s">$</span></span> <span class="c">ls -l work/</span></p>
+    <h1><span class="d">#</span> work</h1>
+    <dl class="ls">
+      <div><dt>programming/</dt><dd>Software and scripts, from small utilities to full applications. Everything goes in git.</dd></div>
+      <div><dt>it/</dt><dd>Systems, networks, troubleshooting, and keeping things running.</dd></div>
+      <div><dt>tinkering/</dt><dd>Hardware, gadgets, and experiments, mostly to see what happens.</dd></div>
+      <div><dt>automation/</dt><dd>Anything repetitive gets a script, a schedule, or both.</dd></div>
+    </dl>
+    <p class="cmd"><span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~/work</span><span class="s">$</span></span> <span class="c">ls projects/</span></p>
+    <dl class="ls">
+      <div><dt>windows-zmanim/</dt><dd>Portable Windows app for Zmanim. Release 1.1 is out.<br><a href="https://github.com/ChaimWieder/Windows-Zmanim" target="_blank" rel="noopener noreferrer">source on GitHub</a><br><a href="https://github.com/ChaimWieder/Windows-Zmanim/releases/tag/V1.1" target="_blank" rel="noopener noreferrer">release 1.1</a></dd></div>
+      <div><dt>github/</dt><dd>My code lives on GitHub as ChaimWieder.<br><a href="https://github.com/ChaimWieder" target="_blank" rel="noopener noreferrer">GitHub profile</a></dd></div>
+    </dl>
+    <p class="cmd"><span class="ps"><span class="u">ayilmeshilesh<span class="h">@localhost</span></span><span class="s">:</span><span class="p">~/work</span><span class="s">$</span></span> <span class="c">crontab -l</span></p>
+<pre class="blk"><code><span class="c"># m h dom mon dow  command</span>
+0 7 * * *    make-coffee --strong
+*/5 * * * *  check-on-the-things-that-break
+@reboot      fix-whatever-broke-last-time</code></pre>
+  </main>
+  <footer class="status">
+    <span>static html, no cookies, no trackers</span>
+    <span id="ver"></span>
+  </footer>
+</div>
+</body>
+</html>
